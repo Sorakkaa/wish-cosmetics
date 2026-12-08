@@ -1,27 +1,4 @@
 {
   "version": 1,
-  "cosmetics": [
-    {
-      "id": "star_crown",
-      "name": "Starlight Crown",
-      "slot": "hat",
-      "anchor": "head",
-      "color": "#FFD147",
-      "modelUrl": "models/star_crown.geo.json",
-      "modelSha256": "4b270545ff55595e67bab4115c856a4a42bbbd4d021e7a38344e2c0469d7e647",
-      "textureUrl": "textures/star_crown.png",
-      "textureSha256": "70cd89368c9dd15a9458d3adcb0d73e88cfd77e1aed8a758de0443c1d191512b",
-      "scale": 1.0,
-      "offset": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "animation": {
-        "type": "float",
-        "speed": 1.0,
-        "amplitude": 0.04
-      }
-    }
-  ]
+  "cosmetics": []
 }
